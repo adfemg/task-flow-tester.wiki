@@ -5,7 +5,7 @@ After finishing the check for updates wizard you need to restart JDeveloper and 
 
 If you need to install the extension when you are offline, you can also use the option to install from local file. You can download the correct install zip file from the [[download page|JDeveloper-Compatibility-Matrix]].
 
-# Running the Task Flow Tester in your Project
+# Running the Task Flow Tester
 After you successfully installed the extension, you can start using the tester in your project. All you need to do is add the ADF EMG Task Flow Tester library to your project. Right-mouse-click on your project, choose `Project Properties...` then click `Libraries and ClassPath` and then click the `Add Library...` button. If the library does not show up in the list, the extension is not installed correctly, and you can try to reinstall it.
 
 After you clicked `OK` to add the library, and clicked `OK` to dismiss the project properties dialog, the following dialog appears, indicating a run configuration named `Task Flow Tester` has been added to your project, which is also set as default run configuration
