@@ -6,6 +6,12 @@ When testing task flows that use page fragments, these task flows run within the
 
 Creating a custom tester launch page, is very easy because a task flow tester page template is provided that includes all the functionality you need to run the task flow tester. All you need to do is to launch the `New JSF Page` dialog in JDeveloper, and then base the page on the `ADF EMG Task Flow Tester` page template as shown below.
 
+[[img-launcher/01-create-jsf-page.jpg]]
+
 Now, you can add the definitions to your own tester page as you like. For example, you can add your own custom Javascript library as shown below.
 
+[[img-launcher/02-edit-jsf-page.jpg]]
+
 You can now directly run this page allowing you to test your task flows with your own tester launch page which includes all the required definitions. To make things even easier, you can change the Task Flow Tester run configuration that has been added to the project to point to your custom tester launch page. To do this go to `Project properties` > `Run/Debug/Profile`. Then select the `Task Flow Tester` run configuration and click the edit icon. Using the `Browse` button you can change the `Default Run Target` to use your custom tester launch page.
+
+[[img-launcher/03-edit-run-config.jpg]]
