@@ -1,5 +1,7 @@
 # Loading Available Task Flows
-You can use the [IMAGE] icon to launch a dialog to load available task flows.
+You can use the [[img-load-save/icon-load.png]] icon to launch a dialog to load available task flows.
+
+[[img-load-save/01-load.jpg]]
 
 The `Load from Directory` field is used to determine the starting point for searching task flows relative to the web root (`public_html`) folder of your web application. If you did not follow the best practice to store task flow definitions under (a sub-directory of) the `WEB-INF` folder, you need to change this directory to point to a directory that does contain task flows. If you want to start searching in the web root folder, you need to specify a `/` as value.
 
@@ -17,12 +19,16 @@ If your web application contains ADF libraries, and these libraries also contain
 If multiple files contain the same task flow, then the testcases of these task flows will be presented together under the the task flow node in the tree menu. Testcases with the same name are loaded both, they will show up as two entries with the same name in the tree menu. If the XML file contains a task flow definition that no longer exists or cannot be loaded in the context of the web application it will be ignored. If the XML file contains a task flow input parameter that no longer exists in the task flow definition, it will be ignored as well. If a new task flow input parameter has been added that is not yet present in the XML, it will be displayed when the testcase is selected, but of course without a value.
 
 #Exporting Task Flows and Testcases
-You can use the [IMAGE] icon to launch a dialog to export task flows and their testcases to XML.
+You can use the [[img-load-save/icon-export.png]] icon to launch a dialog to export task flows and their testcases to XML.
+
+[[img-load-save/02-export.jpg]]
 
 You can either copy and paste (parts of) the XML to an existing export file, or export directly to a new file using the `Export to File...` button.
 
 #Importing Task Flows and Testcases
-You can use the [IMAGE] icon to launch a dialog to import task flows and their testcases to XML.
+You can use the [[img-load-save/icon-import.png]] icon to launch a dialog to import task flows and their testcases to XML.
+
+[[img-load-save/03-import.jpg]]
 
 Note that the XML that you provide, must have the following structure:
 ```xml
@@ -37,7 +43,9 @@ Note that the XML that you provide, must have the following structure:
 If the enclosing `<TaskFlowTester>` tags are missing the import will fail. If the XML file contains a task flow definition that no longer exists or cannot be loaded in the context of the web application it will be ignored. If the XML file contains a task flow input parameter that no longer exists in the task flow definition, it will be ignored as well. If a new task flow input parameter has been added that is not yet present in the XML, it will be displayed when the testcase is selected, but of course without a value.
 
 #Adding a Single Task Flow
-You can use the [IMAGE] icon to launch a dialog to add a single task flow to the tree menu.
+You can use the [[img-load-save/icon-add.png]] icon to launch a dialog to add a single task flow to the tree menu.
+
+[[img-load-save/04-add.jpg]]
 
 In the `Task Flow Id` field you should enter the fully qualified name of the taskflow. This is of the form `<document path and name>#<local task flow id>`. For example `/WEB-INF/mytask-tf.xml#mytask` Only if the document name (without the .xml extension) is the same as the local task flow id as specified inside the task flow definition, you can omit the # and local task flow id.
 
